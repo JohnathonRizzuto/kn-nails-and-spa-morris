@@ -1,0 +1,15 @@
+{
+  "name": "KN Nails & Spa",
+  "town": "Morris IL",
+  "type": "nail salon",
+  "address": "1828 N Division St, Morris, IL 60450",
+  "phone": "8157050146",
+  "checklistComplete": 7,
+  "outreachEligible": false,
+  "bookingUrl": "",
+  "designNotes": "Basic email-track one-pager (no Canva/Adobe pass). Solid #1f1320 bg, #e58fb0 accent, Poppins/Inter. Schema NailSalon. Unsplash hero (REPLACE WITH REAL PHOTO). Source: Outscraper task 20260607073014s65.",
+  "researchStartedAt": "2026-06-07T07:40:00Z",
+  "stage1FinishedAt": "2026-06-07T07:45:00Z",
+  "leadSource": "outscraper-20260607073014s65",
+  "ownerEmailNote": "No reliable owner email found (Outscraper contacts enrichment returned mismatched/junk addresses). Walk-in/call lead."
+}
